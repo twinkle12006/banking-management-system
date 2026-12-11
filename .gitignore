@@ -1,0 +1,22 @@
+# Maven build output
+target/
+
+# Credentials - NEVER commit these
+src/main/resources/application.properties
+.env
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+logs/
